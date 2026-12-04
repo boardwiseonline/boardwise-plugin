@@ -1,0 +1,25 @@
+{
+  "name": "boardwise",
+  "version": "0.1.0",
+  "description": "General guidance for licensed professionals facing licensing-board complaints, investigations, CE audits, deadlines and next steps. Not legal advice.",
+  "author": {
+    "name": "BoardWise",
+    "email": "support@boardwise.online",
+    "url": "https://boardwise.online"
+  },
+  "homepage": "https://boardwise.online/mcp",
+  "repository": "https://github.com/boardwiseonline/boardwise-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "licensing board",
+    "professional license",
+    "board complaint",
+    "CE audit",
+    "nursing",
+    "healthcare compliance"
+  ],
+  "icon": "./assets/logo.png",
+  "supportUrl": "https://boardwise.online/contact",
+  "privacyPolicyUrl": "https://boardwise.online/privacy-policy",
+  "termsOfServiceUrl": "https://boardwise.online/terms-of-service"
+}

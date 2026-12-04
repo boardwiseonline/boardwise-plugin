@@ -1,0 +1,17 @@
+{
+  "name": "boardwise",
+  "description": "BoardWise plugins for AI assistants.",
+  "owner": {
+    "name": "BoardWise",
+    "email": "support@boardwise.online",
+    "url": "https://boardwise.online"
+  },
+  "plugins": [
+    {
+      "name": "boardwise",
+      "source": "./",
+      "description": "General guidance for licensed professionals facing licensing-board complaints, investigations, CE audits, deadlines and next steps. Not legal advice.",
+      "version": "0.1.0"
+    }
+  ]
+}

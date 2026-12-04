@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boardwise": {
+      "type": "http",
+      "url": "https://boardwise.online/mcp"
+    }
+  }
+}

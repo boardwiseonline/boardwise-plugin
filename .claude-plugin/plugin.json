@@ -1,6 +1,6 @@
 {
   "name": "boardwise",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "General guidance for licensed professionals facing licensing-board complaints, investigations, CE audits, deadlines and next steps. Not legal advice.",
   "author": {
     "name": "BoardWise",
@@ -21,5 +21,11 @@
   "icon": "./assets/logo.png",
   "supportUrl": "https://boardwise.online/contact",
   "privacyPolicyUrl": "https://boardwise.online/privacy-policy",
-  "termsOfServiceUrl": "https://boardwise.online/terms-of-service"
+  "termsOfServiceUrl": "https://boardwise.online/terms-of-service",
+  "mcpServers": {
+    "boardwise": {
+      "type": "http",
+      "url": "https://boardwise.online/mcp"
+    }
+  }
 }

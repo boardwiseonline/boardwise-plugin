@@ -11,7 +11,7 @@
       "name": "boardwise",
       "source": "./",
       "description": "General guidance for licensed professionals facing licensing-board complaints, investigations, CE audits, deadlines and next steps. Not legal advice.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
